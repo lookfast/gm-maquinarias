@@ -1,0 +1,20 @@
+{
+  "nombre": "CARRO PARA DRONES",
+  "categoria": "acoplados",
+  "fotos": [
+    "/img/whatsapp-image-2026-11-12-at-54949-pm.jpeg",
+    "/img/whatsapp-image-2026-11-12-at-54949-pm-1.jpeg"
+  ],
+  "moneda": "USD",
+  "etiqueta": "Se puede pisar arriba del techo",
+  "resumen": "Carro para drones 4x1,80\n1.30 la parte cerrada",
+  "datos": [
+    {
+      "dato": "Capacidad: 3.500 kilos"
+    }
+  ],
+  "destacado": false,
+  "enPortada": false,
+  "vendido": false,
+  "visible": true
+}
